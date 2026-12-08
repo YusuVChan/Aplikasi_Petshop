@@ -2,7 +2,7 @@
 
 function apakahSudahLogin() {
     if (!isset($_SESSION['username'])) {
-        header("Location: login.php");
+        header("Location: pages/auth/login.php");
         exit();
     }
 }

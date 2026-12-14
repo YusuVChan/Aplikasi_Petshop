@@ -7,14 +7,40 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <main>
-        <form action="proses_login.php" method="POST">
-            <label for="username">Username:</label>
-            <input type="text" id="username" name="username" required><br><br>
-            <label for="password">Password:</label>
-            <input type="password" id="password" name="password" required><br><br>
-            <input type="submit" value="Login">
-        </form>
-    <main>
-</body>
+    <main><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+    <body>
+        <main>
+            <h2>Login</h2>
+            <p>Masukan email dan password Anda</p>
+            <form action="../../proses/proses_login.php" method="POST">
+                <div>
+                    <label for="email">Email</label><br>
+                    <input type="email" name="email" id="email" placeholder="Enter your email" required>
+                </div>
+                <br>
+
+                <div>
+                    <label for="password">Password</label>
+                    <a href="#">Forgot Your Password?</a><br>
+                    <input type="password" name="password" id="password" placeholder=" password" required>
+                </div>
+                <br>
+
+                <div>
+                    <button type="submit">Login</button>
+                </div>
+                <br>
+            </form>
+
+            <div>
+                <p>Don't have an account? <a href="register.php">Register</a></p>
+            </div>
+        </main>
+    </body>
 </html>

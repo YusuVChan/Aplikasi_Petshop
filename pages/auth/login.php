@@ -18,7 +18,6 @@
         <main>
             <h2>Login</h2>
             <p>Masukan email dan password Anda</p>
-
             <form action="../../proses/proses_login.php" method="POST">
                 <div>
                     <label for="email">Email</label><br>
@@ -37,10 +36,6 @@
                     <button type="submit">Login</button>
                 </div>
                 <br>
-                
-                <di>
-                    <button type="button">>login with Google</button>
-                </div>
             </form>
 
             <div>

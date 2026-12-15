@@ -20,8 +20,8 @@
             <p>Masukan email dan password Anda</p>
             <form action="../../proses/proses_login.php" method="POST">
                 <div>
-                    <label for="email">Email</label><br>
-                    <input type="email" name="email" id="email" placeholder="Enter your email" required>
+                    <label for="username">Username</label><br>
+                    <input type="text" name="username" id="username" placeholder="Enter your username" required>
                 </div>
                 <br>
 

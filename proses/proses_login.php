@@ -15,8 +15,13 @@ $user = mysqli_fetch_assoc($result);
 if ($user && password_verify($password, $user['password'])) {
     session_start();
     $_SESSION['user'] = $user;
-    header("Location: ../pages/admin/dashboard.php");
-    exit();
+    if ($user['role'] === 'admin') {
+        header("Location: ../pages/admin/admin.php");
+        exit();
+    } else {
+        header("Location: ../pages/admin/dashboard.php");
+        exit();
+    }
 } else {
     echo "username atau password salah";
 }

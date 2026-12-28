@@ -1,6 +1,6 @@
 <?php
 
-require_once 'validasi.php';
+require_once '../../proses/validasi.php';
 
 apakahSudahLogin();
 

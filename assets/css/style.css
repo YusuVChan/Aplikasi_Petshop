@@ -1,62 +1,64 @@
-
-body.auth-page {
-    margin: 0;
-}
-
-.auth-wrapper {
+.halaman {
     min-height: 100vh;
     padding: 20px;
     display: flex;
     justify-content: center;
     align-items: center;
-    background: #4B3832; 
+    background-image: url('../images/background.jpeg'); 
     font-family: Arial, sans-serif;
     box-sizing: border-box;
+    margin: 0;
 }
 
-.auth-box {
+.container {
     width: 100%;
     max-width: 340px;
     padding: 28px;
     border-radius: 14px;
-    border: 1px solid #DCC7AA; 
-    background: #6F4E37; 
-    color: #FFFDF7; 
+    border: 1px solid #F5E6CA; 
+    background-color: rgba(30, 25, 22, 0.50); 
     box-sizing: border-box;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.25);
 }
 
-.auth-box h2,
-.auth-box p {
+.container h2 {
     text-align: center;
+    color: #F5E6CA;
 }
 
-.auth-box input {
+.container label {
+    display: block;
+    margin-bottom: 6px;
+    color: #F5E6CA;
+}
+
+.container input {
     width: 100%;
     padding: 10px 14px;
     margin: 6px 0 14px;
     border-radius: 20px;
     border: 1px solid #F5E6CA; 
-    background: transparent;
-    color: #FFFDF7;
+    background-color: rgba(128, 128, 128, 0.25);
+    color:  #F5E6CA;
     box-sizing: border-box;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.15);
 }
 
-.auth-box input::placeholder {
-    color: #DCC7AA;
+.container input::placeholder {
+    color:  #F5E6CA;
 }
 
-.auth-box button {
+.container button {
     width: 100%;
     padding: 10px;
     margin-top: 14px;
     border: none;
     border-radius: 20px;
-    background: #FFFDF7;
+    background-color: #F5E6CA;
     color: #4B3832;
-    font-weight: bold;
     cursor: pointer;
 }
 
-.auth-box a {
+.hyperlink {
     color: #F5E6CA;
 }

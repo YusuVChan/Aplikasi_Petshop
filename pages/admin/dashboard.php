@@ -6,11 +6,11 @@
     <title>Dashboard</title>
     <link rel="stylesheet" href="../../assets/css/style.css">
 </head>
-<body class="dashboard">
+<body class="beda">
     <main>
-        <header class="header">
+        <div class="header">
             <h1>Dashboard</h1>
-        </header>
+        </div>
         <div>
             <h1>Selamat datang di halaman dashboard</h1>
             <p>Ini adalah dashboard petshop</p>

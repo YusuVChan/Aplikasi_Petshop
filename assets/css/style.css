@@ -11,6 +11,20 @@
     margin: 0;
 }
 
+/*ini class halaman untuk page admin, dashboard, dan pembeli*/
+
+.beda{
+    min-height: 100vh;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('../images/background.jpeg'); 
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+}
+
 /*ini container khususs untuk login dan register page*/
 .container {
     width: 100%;
@@ -65,24 +79,13 @@
     color: #F5E6CA;
 }
 
-/*ini class halaman untuk page admin, dashboard, dan pembeli*/
-.dashboard {
-    min-height: 100vh;
-    padding: 20px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-image: url('../images/background.jpeg'); 
-    font-family: Arial, sans-serif;
-    box-sizing: border-box;
-    margin: 0;
-}
+
 /*ini class untuk header di page admin, dashbord, dan pembeli*/
 .header {
       position: sticky;
-      top: 0; /* Wajib ada agar header tahu di titik mana ia harus menempel */
+      top: 0;
       background-color: #2c3e50;
       color: white;
       padding: 15px 20px;
-      z-index: 1000; /* Memastikan header selalu berada di lapisan paling depan */
+      z-index: 1000;
     }

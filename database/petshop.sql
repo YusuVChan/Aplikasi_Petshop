@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Dec 14, 2026 at 04:22 PM
+-- Generation Time: Jan 01, 2027 at 01:41 AM
 -- Server version: 8.0.30
 -- PHP Version: 8.1.10
 
@@ -47,6 +47,16 @@ CREATE TABLE `kategori` (
   `nama_kategori` varchar(100) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
+--
+-- Dumping data for table `kategori`
+--
+
+INSERT INTO `kategori` (`id_kategori`, `nama_kategori`) VALUES
+(1, 'Makanan'),
+(2, 'Obat & Vitamin'),
+(3, 'Aksesoris'),
+(4, 'Perlengkapan');
+
 -- --------------------------------------------------------
 
 --
@@ -89,6 +99,13 @@ CREATE TABLE `produk` (
   `harga_jual` decimal(12,2) NOT NULL DEFAULT '0.00',
   `stok` int NOT NULL DEFAULT '0'
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+--
+-- Dumping data for table `produk`
+--
+
+INSERT INTO `produk` (`id_produk`, `kode_produk`, `nama_produk`, `id_kategori`, `harga_beli`, `harga_jual`, `stok`) VALUES
+(1, '1111', 'wiskas', 1, '100000.00', '1300000.00', 15);
 
 -- --------------------------------------------------------
 
@@ -173,7 +190,7 @@ ALTER TABLE `detail_penjualan`
 -- AUTO_INCREMENT for table `kategori`
 --
 ALTER TABLE `kategori`
-  MODIFY `id_kategori` int NOT NULL AUTO_INCREMENT;
+  MODIFY `id_kategori` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
 
 --
 -- AUTO_INCREMENT for table `pelanggan`
@@ -191,7 +208,7 @@ ALTER TABLE `penjualan`
 -- AUTO_INCREMENT for table `produk`
 --
 ALTER TABLE `produk`
-  MODIFY `id_produk` int NOT NULL AUTO_INCREMENT;
+  MODIFY `id_produk` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
 -- AUTO_INCREMENT for table `users`
